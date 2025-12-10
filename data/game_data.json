@@ -1,0 +1,58 @@
+{
+    "players": {
+        "root": {
+            "guess_number": {
+                "high_score": 0,
+                "total_games": 0,
+                "best_time": null
+            },
+            "idiom_chain": {
+                "high_score": 0,
+                "total_games": 0,
+                "best_time": null
+            },
+            "rock_paper_scissors": {
+                "wins": 15,
+                "losses": 16,
+                "draws": 20
+            },
+            "memory_card": {
+                "best_time": null,
+                "total_games": 0
+            },
+            "blackjack": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "best_win_streak": 0
+            }
+        },
+        "666": {
+            "guess_number": {
+                "high_score": 75,
+                "total_games": 3,
+                "best_time": 15.28723430633545
+            },
+            "idiom_chain": {
+                "high_score": 10,
+                "total_games": 0,
+                "best_time": null
+            },
+            "rock_paper_scissors": {
+                "wins": 34,
+                "losses": 47,
+                "draws": 35
+            },
+            "memory_card": {
+                "best_time": 31.868404626846313,
+                "total_games": 2
+            },
+            "blackjack": {
+                "wins": 6,
+                "losses": 7,
+                "draws": 1,
+                "best_win_streak": 0
+            }
+        }
+    }
+}
